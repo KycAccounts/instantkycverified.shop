@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1408" height="1008" viewBox="0 0 1408 1008" role="img" aria-label="Grid of sealed verified account cards">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#290b0e"/>
+      <stop offset="100%" stop-color="#3c161a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1408" height="1008" fill="url(#bg)"/>
+  <text x="704" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#b36672" letter-spacing="4">EVERY CARD SEALED</text>
+<g>
+    <rect x="140" y="160" width="330" height="300" rx="24" fill="#ffffff" opacity="0.97"/>
+    <rect x="168" y="190" width="120" height="20" rx="10" fill="#5e001a"/>
+    <rect x="168" y="232" width="200" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="168" y="260" width="150" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="168" y="310" width="274" height="54" rx="12" fill="#f6e8ea"/>
+    <text x="188" y="346" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#43000e">Verified · Sealed</text>
+    <polygon points="440.0,400.0 435.1,408.8 432.4,418.4 422.8,421.1 414.0,426.0 405.2,421.1 395.6,418.4 392.9,408.8 388.0,400.0 392.9,391.2 395.6,381.6 405.2,378.9 414.0,374.0 422.8,378.9 432.4,381.6 435.1,391.2" fill="#fed081"/>
+  <circle cx="414" cy="400" r="16" fill="none" stroke="#290b0e" stroke-width="2" opacity="0.55"/>
+  <path d="M 405 400 l 6 7 l 13 -14" stroke="#290b0e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g><g>
+    <rect x="530" y="160" width="330" height="300" rx="24" fill="#ffffff" opacity="0.97"/>
+    <rect x="558" y="190" width="120" height="20" rx="10" fill="#5e001a"/>
+    <rect x="558" y="232" width="200" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="558" y="260" width="150" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="558" y="310" width="274" height="54" rx="12" fill="#f6e8ea"/>
+    <text x="578" y="346" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#43000e">Verified · Sealed</text>
+    <polygon points="830.0,400.0 825.1,408.8 822.4,418.4 812.8,421.1 804.0,426.0 795.2,421.1 785.6,418.4 782.9,408.8 778.0,400.0 782.9,391.2 785.6,381.6 795.2,378.9 804.0,374.0 812.8,378.9 822.4,381.6 825.1,391.2" fill="#fed081"/>
+  <circle cx="804" cy="400" r="16" fill="none" stroke="#290b0e" stroke-width="2" opacity="0.55"/>
+  <path d="M 795 400 l 6 7 l 13 -14" stroke="#290b0e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g><g>
+    <rect x="920" y="160" width="330" height="300" rx="24" fill="#ffffff" opacity="0.97"/>
+    <rect x="948" y="190" width="120" height="20" rx="10" fill="#5e001a"/>
+    <rect x="948" y="232" width="200" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="948" y="260" width="150" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="948" y="310" width="274" height="54" rx="12" fill="#f6e8ea"/>
+    <text x="968" y="346" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#43000e">Verified · Sealed</text>
+    <polygon points="1220.0,400.0 1215.1,408.8 1212.4,418.4 1202.8,421.1 1194.0,426.0 1185.2,421.1 1175.6,418.4 1172.9,408.8 1168.0,400.0 1172.9,391.2 1175.6,381.6 1185.2,378.9 1194.0,374.0 1202.8,378.9 1212.4,381.6 1215.1,391.2" fill="#fed081"/>
+  <circle cx="1194" cy="400" r="16" fill="none" stroke="#290b0e" stroke-width="2" opacity="0.55"/>
+  <path d="M 1185 400 l 6 7 l 13 -14" stroke="#290b0e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g><g>
+    <rect x="140" y="540" width="330" height="300" rx="24" fill="#ffffff" opacity="0.97"/>
+    <rect x="168" y="570" width="120" height="20" rx="10" fill="#5e001a"/>
+    <rect x="168" y="612" width="200" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="168" y="640" width="150" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="168" y="690" width="274" height="54" rx="12" fill="#f6e8ea"/>
+    <text x="188" y="726" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#43000e">Verified · Sealed</text>
+    <polygon points="440.0,780.0 435.1,788.8 432.4,798.4 422.8,801.1 414.0,806.0 405.2,801.1 395.6,798.4 392.9,788.8 388.0,780.0 392.9,771.2 395.6,761.6 405.2,758.9 414.0,754.0 422.8,758.9 432.4,761.6 435.1,771.2" fill="#fed081"/>
+  <circle cx="414" cy="780" r="16" fill="none" stroke="#290b0e" stroke-width="2" opacity="0.55"/>
+  <path d="M 405 780 l 6 7 l 13 -14" stroke="#290b0e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g><g>
+    <rect x="530" y="540" width="330" height="300" rx="24" fill="#ffffff" opacity="0.97"/>
+    <rect x="558" y="570" width="120" height="20" rx="10" fill="#5e001a"/>
+    <rect x="558" y="612" width="200" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="558" y="640" width="150" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="558" y="690" width="274" height="54" rx="12" fill="#f6e8ea"/>
+    <text x="578" y="726" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#43000e">Verified · Sealed</text>
+    <polygon points="830.0,780.0 825.1,788.8 822.4,798.4 812.8,801.1 804.0,806.0 795.2,801.1 785.6,798.4 782.9,788.8 778.0,780.0 782.9,771.2 785.6,761.6 795.2,758.9 804.0,754.0 812.8,758.9 822.4,761.6 825.1,771.2" fill="#fed081"/>
+  <circle cx="804" cy="780" r="16" fill="none" stroke="#290b0e" stroke-width="2" opacity="0.55"/>
+  <path d="M 795 780 l 6 7 l 13 -14" stroke="#290b0e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g><g>
+    <rect x="920" y="540" width="330" height="300" rx="24" fill="#ffffff" opacity="0.97"/>
+    <rect x="948" y="570" width="120" height="20" rx="10" fill="#5e001a"/>
+    <rect x="948" y="612" width="200" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="948" y="640" width="150" height="16" rx="8" fill="#c6a4a8"/>
+    <rect x="948" y="690" width="274" height="54" rx="12" fill="#f6e8ea"/>
+    <text x="968" y="726" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#43000e">Verified · Sealed</text>
+    <polygon points="1220.0,780.0 1215.1,788.8 1212.4,798.4 1202.8,801.1 1194.0,806.0 1185.2,801.1 1175.6,798.4 1172.9,788.8 1168.0,780.0 1172.9,771.2 1175.6,761.6 1185.2,758.9 1194.0,754.0 1202.8,758.9 1212.4,761.6 1215.1,771.2" fill="#fed081"/>
+  <circle cx="1194" cy="780" r="16" fill="none" stroke="#290b0e" stroke-width="2" opacity="0.55"/>
+  <path d="M 1185 780 l 6 7 l 13 -14" stroke="#290b0e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
